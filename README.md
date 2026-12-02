@@ -8,3 +8,7 @@ in here!
 ```bash
 npx skills add johngeorgesample/skills
 ```
+
+## Orchestrator skills
+
+`operator`, `planner`, `worker`, and `reviewer` depend on `~/orchestrator` (contracts, `bin/` scripts, schemas, templates), which isn't in this repo. They won't run without it.
